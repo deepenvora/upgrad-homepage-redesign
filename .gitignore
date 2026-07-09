@@ -8,3 +8,6 @@ Icon
 Thumbs.db
 ehthumbs.db
 desktop.ini
+
+# Local Netlify folder
+.netlify
